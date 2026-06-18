@@ -1,0 +1,1436 @@
+{
+  "name": "Zombie Storm",
+  "commander": {
+    "primary": {
+      "scryfall_id": "afe3b678-b340-4c53-bbf6-19252a809d73",
+      "name": "Geralf, the Fleshwright",
+      "mana_cost": "{2}{U}",
+      "cmc": 3.0,
+      "type_line": "Legendary Creature — Human Warlock",
+      "colors": [
+        "U"
+      ],
+      "color_identity": [
+        "U"
+      ],
+      "oracle_text": "Whenever you cast a spell during your turn other than your first spell that turn, create a 2/2 blue and black Zombie Rogue creature token.\nWhenever a Zombie you control enters, put a +1/+1 counter on it for each other Zombie that entered the battlefield under your control this turn.",
+      "is_basic_land": false,
+      "image_url": "https://cards.scryfall.io/normal/front/a/f/afe3b678-b340-4c53-bbf6-19252a809d73.jpg?1712355427"
+    },
+    "secondary": null
+  },
+  "entries": [
+    {
+      "card": {
+        "scryfall_id": "afe3b678-b340-4c53-bbf6-19252a809d73",
+        "name": "Geralf, the Fleshwright",
+        "mana_cost": "{2}{U}",
+        "cmc": 3.0,
+        "type_line": "Legendary Creature — Human Warlock",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Whenever you cast a spell during your turn other than your first spell that turn, create a 2/2 blue and black Zombie Rogue creature token.\nWhenever a Zombie you control enters, put a +1/+1 counter on it for each other Zombie that entered the battlefield under your control this turn.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/a/f/afe3b678-b340-4c53-bbf6-19252a809d73.jpg?1712355427"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8",
+        "name": "Aetherize",
+        "mana_cost": "{3}{U}",
+        "cmc": 4.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Return all attacking creatures to their owner's hand.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/1/e/1e5530fc-0291-4a17-b048-c5d24e6f51d8.jpg?1730489167"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "b5cb6da6-d43b-4ad1-bb77-9eeb6d15240c",
+        "name": "Aetherspouts",
+        "mana_cost": "{3}{U}{U}",
+        "cmc": 5.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "For each attacking creature, its owner puts it on their choice of the top or bottom of their library.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/b/5/b5cb6da6-d43b-4ad1-bb77-9eeb6d15240c.jpg?1637629569"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "019b51b0-e5c6-4208-922b-7736686dddcd",
+        "name": "Agatha's Soul Cauldron",
+        "mana_cost": "{2}",
+        "cmc": 2.0,
+        "type_line": "Legendary Artifact",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "You may spend mana as though it were mana of any color to activate abilities of creatures you control.\nCreatures you control with +1/+1 counters on them have all activated abilities of all creature cards exiled with Agatha's Soul Cauldron.\n{T}: Exile target card from a graveyard. When a creature card is exiled this way, put a +1/+1 counter on target creature you control.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/0/1/019b51b0-e5c6-4208-922b-7736686dddcd.jpg?1692939838"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "09cb4254-b88c-4231-b604-a144a20187a2",
+        "name": "Arcane Signet",
+        "mana_cost": "{2}",
+        "cmc": 2.0,
+        "type_line": "Artifact",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/0/9/09cb4254-b88c-4231-b604-a144a20187a2.jpg?1781100392"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "dd547601-d650-4a02-a3a4-890bcef03a7c",
+        "name": "Archmage Emeritus",
+        "mana_cost": "{2}{U}{U}",
+        "cmc": 4.0,
+        "type_line": "Creature — Human Wizard",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Magecraft — Whenever you cast or copy an instant or sorcery spell, draw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/d/d/dd547601-d650-4a02-a3a4-890bcef03a7c.jpg?1775940916"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "17ab958a-abc6-472e-ad6a-97c731d89c74",
+        "name": "Boomerang Basics",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Sorcery — Lesson",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Return target nonland permanent to its owner's hand. If you controlled that permanent, draw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/1/7/17ab958a-abc6-472e-ad6a-97c731d89c74.jpg?1764120201"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "b5545882-6963-4729-b2c6-fb4bdc75ffcc",
+        "name": "Brainstorm",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Draw three cards, then put two cards from your hand on top of your library in any order.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/b/5/b5545882-6963-4729-b2c6-fb4bdc75ffcc.jpg?1764118762"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "dead85f7-865c-4f7d-ad6c-014d4e90f8be",
+        "name": "Castle Vantress",
+        "mana_cost": "",
+        "cmc": 0.0,
+        "type_line": "Land",
+        "colors": [],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "This land enters tapped unless you control an Island.\n{T}: Add {U}.\n{2}{U}{U}, {T}: Scry 2.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/d/e/dead85f7-865c-4f7d-ad6c-014d4e90f8be.jpg?1726285380"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "0dca4f46-0aad-484f-b4ea-ed61a4fc1a89",
+        "name": "Cerulean Wisps",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Target creature becomes blue until end of turn. Untap that creature.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/0/d/0dca4f46-0aad-484f-b4ea-ed61a4fc1a89.jpg?1562826712"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "9746790c-a426-4135-8c9d-afb82a0c26b8",
+        "name": "Cloak of Feathers",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Sorcery",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Target creature gains flying until end of turn.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/9/7/9746790c-a426-4135-8c9d-afb82a0c26b8.jpg?1562447342"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "018257cf-8981-4691-92ab-6a33f77c9680",
+        "name": "Crashing Drawbridge",
+        "mana_cost": "{2}",
+        "cmc": 2.0,
+        "type_line": "Artifact Creature — Wall",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "Defender\n{T}: Creatures you control gain haste until end of turn.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/0/1/018257cf-8981-4691-92ab-6a33f77c9680.jpg?1743207297"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "e4ce5aa7-70cb-4ab2-9a25-4363aa2b370f",
+        "name": "Cyber Conversion",
+        "mana_cost": "{U}{U}",
+        "cmc": 2.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Turn target creature face down. It's a 2/2 Cyberman artifact creature.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/e/4/e4ce5aa7-70cb-4ab2-9a25-4363aa2b370f.jpg?1696636557"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "fd51f8f0-779b-40bb-b65c-5907f816676e",
+        "name": "Deserted Temple",
+        "mana_cost": "",
+        "cmc": 0.0,
+        "type_line": "Land",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "{T}: Add {C}.\n{1}, {T}: Untap target land.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/f/d/fd51f8f0-779b-40bb-b65c-5907f816676e.jpg?1718220923"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "9c07dda8-06dd-499a-9825-dc6b9a73e455",
+        "name": "Drannith Ruins",
+        "mana_cost": "",
+        "cmc": 0.0,
+        "type_line": "Land",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "{T}: Add {C}.\n{2}, {T}: Put two +1/+1 counters on target non-Human creature that entered this turn.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/9/c/9c07dda8-06dd-499a-9825-dc6b9a73e455.jpg?1684340879"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "5d987d26-c8e8-4edf-8ac0-6a2980265710",
+        "name": "Echoing Truth",
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Return target nonland permanent and all other permanents with the same name as that permanent to their owners' hands.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/5/d/5d987d26-c8e8-4edf-8ac0-6a2980265710.jpg?1673305149"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "cf5479c7-9e46-4a57-abe7-8cc670de89e4",
+        "name": "Enter the Enigma",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Sorcery",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Target creature can't be blocked this turn.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/c/f/cf5479c7-9e46-4a57-abe7-8cc670de89e4.jpg?1726286051"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "0389daf7-0818-488f-8e6a-94818a6c94a6",
+        "name": "Eternal of Harsh Truths",
+        "mana_cost": "{2}{U}",
+        "cmc": 3.0,
+        "type_line": "Creature — Zombie Cleric",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Afflict 2 (Whenever this creature becomes blocked, defending player loses 2 life.)\nWhenever this creature attacks and isn't blocked, draw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/0/3/0389daf7-0818-488f-8e6a-94818a6c94a6.jpg?1562787671"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "8b817b17-27cf-4f6b-baf2-4c4dbb3e71d1",
+        "name": "Experimental Augury",
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/8/b/8b817b17-27cf-4f6b-baf2-4c4dbb3e71d1.jpg?1779018206"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "01d3e6ea-4791-4948-af22-c1bd04c34c1e",
+        "name": "Fblthp, Lost on the Range",
+        "mana_cost": "{1}{U}{U}",
+        "cmc": 3.0,
+        "type_line": "Legendary Creature — Homunculus",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Ward {2}\nYou may look at the top card of your library any time.\nThe top card of your library has plot. The plot cost is equal to its mana cost.\nYou may plot nonland cards from the top of your library.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/0/1/01d3e6ea-4791-4948-af22-c1bd04c34c1e.jpg?1712355420"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "c0b86a7b-4912-43a7-ab89-c3432385baa1",
+        "name": "Fleeting Distraction",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Target creature gets -1/-0 until end of turn.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/c/0/c0b86a7b-4912-43a7-ab89-c3432385baa1.jpg?1730489181"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "69890076-9cc4-434f-8618-63b00fdf4515",
+        "name": "Geralf, Visionary Stitcher",
+        "mana_cost": "{2}{U}",
+        "cmc": 3.0,
+        "type_line": "Legendary Creature — Human Wizard",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Zombies you control have flying.\n{U}, {T}, Sacrifice another nontoken creature: Create an X/X blue Zombie creature token, where X is the sacrificed creature's toughness.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/6/9/69890076-9cc4-434f-8618-63b00fdf4515.jpg?1643587870"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "995486ce-58bb-4753-a812-0ca73ef1a235",
+        "name": "Gitaxian Probe",
+        "mana_cost": "{U/P}",
+        "cmc": 1.0,
+        "type_line": "Sorcery",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "({U/P} can be paid with either {U} or 2 life.)\nLook at target player's hand.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/9/9/995486ce-58bb-4753-a812-0ca73ef1a235.jpg?1562880052"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "5e14060f-9167-4e28-a053-77689e066e30",
+        "name": "God-Eternal Kefnet",
+        "mana_cost": "{2}{U}{U}",
+        "cmc": 4.0,
+        "type_line": "Legendary Creature — Zombie God",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Flying\nYou may reveal the first card you draw each turn as you draw it. Whenever you reveal an instant or sorcery card this way, copy that card and you may cast the copy. That copy costs {2} less to cast.\nWhen God-Eternal Kefnet dies or is put into exile from the battlefield, you may put it into its owner's library third from the top.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/5/e/5e14060f-9167-4e28-a053-77689e066e30.jpg?1559959354"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "492f15f9-8026-4ef7-82b3-389894906297",
+        "name": "Jason Bright, Glowing Prophet",
+        "mana_cost": "{2}{U}",
+        "cmc": 3.0,
+        "type_line": "Legendary Creature — Zombie Mutant Advisor",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Whenever a Zombie or Mutant you control dies, if its power was different from its base power, draw a card.\nCome Fly With Me — {2}, Sacrifice a creature: Put a +1/+1 counter on target creature you control. It gains flying until end of turn.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/4/9/492f15f9-8026-4ef7-82b3-389894906297.jpg?1708745893"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "4911016c-b92a-47cc-9553-b424d7be196a",
+        "name": "Karfell Harbinger",
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Creature — Zombie Wizard",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "{T}: Add {U}. Spend this mana only to foretell a card from your hand or cast an instant or sorcery spell.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/4/9/4911016c-b92a-47cc-9553-b424d7be196a.jpg?1631047299"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "22017ec2-3552-4865-af76-dba042b141f5",
+        "name": "Karn's Bastion",
+        "mana_cost": "",
+        "cmc": 0.0,
+        "type_line": "Land",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "{T}: Add {C}.\n{4}, {T}: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/2/2/22017ec2-3552-4865-af76-dba042b141f5.jpg?1752945351"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "b8b70585-e0ea-4cb4-9360-a8ab47626696",
+        "name": "Lier, Disciple of the Drowned",
+        "mana_cost": "{3}{U}{U}",
+        "cmc": 5.0,
+        "type_line": "Legendary Creature — Human Wizard",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Spells can't be countered.\nEach instant and sorcery card in your graveyard has flashback. The flashback cost is equal to that card's mana cost.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/b/8/b8b70585-e0ea-4cb4-9360-a8ab47626696.jpg?1743206346"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "b61634ae-05be-4b56-8ebb-9d4ade902e42",
+        "name": "Lightning Greaves",
+        "mana_cost": "{2}",
+        "cmc": 2.0,
+        "type_line": "Artifact — Equipment",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/b/6/b61634ae-05be-4b56-8ebb-9d4ade902e42.jpg?1781014227"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "0f2d12fc-38a0-42e6-9caa-7c18bfcf0011",
+        "name": "Mental Modulation",
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "This spell costs {1} less to cast during your turn.\nTap target artifact or creature.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/0/f/0f2d12fc-38a0-42e6-9caa-7c18bfcf0011.jpg?1752946821"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "2623640e-51bb-4aba-a31f-1b6d170f58f6",
+        "name": "Metallic Mimic",
+        "mana_cost": "{2}",
+        "cmc": 2.0,
+        "type_line": "Artifact Creature — Shapeshifter",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "As this creature enters, choose a creature type.\nThis creature is the chosen type in addition to its other types.\nEach other creature you control of the chosen type enters with an additional +1/+1 counter on it.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/2/6/2623640e-51bb-4aba-a31f-1b6d170f58f6.jpg?1780930049"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "0b3c33b7-5b15-4b61-bfd6-1ffa823eb28a",
+        "name": "Midnight Clock",
+        "mana_cost": "{2}{U}",
+        "cmc": 3.0,
+        "type_line": "Artifact",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "{T}: Add {U}.\n{2}{U}: Put an hour counter on this artifact.\nAt the beginning of each upkeep, put an hour counter on this artifact.\nWhen the twelfth hour counter is put on this artifact, shuffle your hand and graveyard into your library, then draw seven cards. Exile this artifact.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/0/b/0b3c33b7-5b15-4b61-bfd6-1ffa823eb28a.jpg?1712354156"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "4cd86997-d7b9-4b5b-9488-11f5c679e4d3",
+        "name": "Mystic Sanctuary",
+        "mana_cost": "",
+        "cmc": 0.0,
+        "type_line": "Land — Island",
+        "colors": [],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "({T}: Add {U}.)\nThis land enters tapped unless you control three or more other Islands.\nWhen this land enters untapped, you may put target instant or sorcery card from your graveyard on top of your library.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/4/c/4cd86997-d7b9-4b5b-9488-11f5c679e4d3.jpg?1775942303"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "486d7edc-d983-41f0-8b78-c99aecd72996",
+        "name": "Otawara, Soaring City",
+        "mana_cost": "",
+        "cmc": 0.0,
+        "type_line": "Legendary Land",
+        "colors": [],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "{T}: Add {U}.\nChannel — {3}{U}, Discard this card: Return target artifact, creature, enchantment, or planeswalker to its owner's hand. This ability costs {1} less to activate for each legendary creature you control.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/4/8/486d7edc-d983-41f0-8b78-c99aecd72996.jpg?1654568960"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "cf5fe687-91e0-4a2b-b973-3190c268a8e2",
+        "name": "Perplexing Test",
+        "mana_cost": "{3}{U}{U}",
+        "cmc": 5.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Choose one —\n• Return all creature tokens to their owners' hands.\n• Return all nontoken creatures to their owners' hands.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/c/f/cf5fe687-91e0-4a2b-b973-3190c268a8e2.jpg?1775940970"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "00cf7bd2-be3f-4cae-82a1-3232b2dc2815",
+        "name": "Pip-Boy 3000",
+        "mana_cost": "{1}",
+        "cmc": 1.0,
+        "type_line": "Artifact — Equipment",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "Whenever equipped creature attacks, choose one —\n• Sort Inventory — Draw a card, then discard a card.\n• Pick a Perk — Put a +1/+1 counter on that creature.\n• Check Map — Untap up to two target lands.\nEquip {2}",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/0/0/00cf7bd2-be3f-4cae-82a1-3232b2dc2815.jpg?1708746148"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "999038b3-7d64-4554-b341-0675d4af8d8b",
+        "name": "Poppet Stitcher // Poppet Factory",
+        "mana_cost": "{2}{U}",
+        "cmc": 3.0,
+        "type_line": "Creature — Human Wizard // Artifact",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Whenever you cast an instant or sorcery spell, create a 2/2 black Zombie creature token with decayed. (It can't block. When it attacks, sacrifice it at end of combat.)\nAt the beginning of your upkeep, if you control three or more creature tokens, you may transform this creature.\nCreature tokens you control lose all abilities and have base power and toughness 3/3.\nAt the beginning of your upkeep, you may transform this artifact.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/9/9/999038b3-7d64-4554-b341-0675d4af8d8b.jpg?1739662178"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "af5b29b3-974c-4200-8df8-b072c11e1600",
+        "name": "Proft's Eidetic Memory",
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Legendary Enchantment",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "When Proft's Eidetic Memory enters, draw a card.\nYou have no maximum hand size.\nAt the beginning of combat on your turn, if you've drawn more than one card this turn, put X +1/+1 counters on target creature you control, where X is the number of cards you've drawn this turn minus one.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/a/f/af5b29b3-974c-4200-8df8-b072c11e1600.jpg?1762773095"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "2d4f0bc7-da7c-4749-a24c-b01f3eb5860c",
+        "name": "Quick Study",
+        "mana_cost": "{2}{U}",
+        "cmc": 3.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Draw two cards.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/2/d/2d4f0bc7-da7c-4749-a24c-b01f3eb5860c.jpg?1775937363"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "ccda5bda-5afd-4548-bd48-12c780bfa68b",
+        "name": "Rapid Hybridization",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Destroy target creature. It can't be regenerated. That creature's controller creates a 3/3 green Frog Lizard creature token.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/c/c/ccda5bda-5afd-4548-bd48-12c780bfa68b.jpg?1775940976"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "920bb44e-aa7f-4ee9-ab19-30114f55ec9b",
+        "name": "Reality Shift",
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Exile target creature. Its controller manifests the top card of their library. (That player puts the top card of their library onto the battlefield face down as a 2/2 creature. If it's a creature card, it can be turned face up any time for its mana cost.)",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/9/2/920bb44e-aa7f-4ee9-ab19-30114f55ec9b.jpg?1775940983"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "a16fccff-ca97-4416-b42f-86d314b1d0af",
+        "name": "Rise from the Tides",
+        "mana_cost": "{5}{U}",
+        "cmc": 6.0,
+        "type_line": "Sorcery",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Create a tapped 2/2 black Zombie creature token for each instant and sorcery card in your graveyard.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/a/1/a16fccff-ca97-4416-b42f-86d314b1d0af.jpg?1736467811"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "714c3a1f-7b30-4ed8-8f38-6176758741fb",
+        "name": "Sakashima of a Thousand Faces",
+        "mana_cost": "{3}{U}",
+        "cmc": 4.0,
+        "type_line": "Legendary Creature — Human Rogue",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "You may have Sakashima enter as a copy of another creature you control, except it has Sakashima's other abilities.\nThe \"legend rule\" doesn't apply to permanents you control.\nPartner (You can have two commanders if both have partner.)",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/7/1/714c3a1f-7b30-4ed8-8f38-6176758741fb.jpg?1608909400"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "a77850b2-6478-449e-bdb9-5b92650e3504",
+        "name": "Sapphire Medallion",
+        "mana_cost": "{2}",
+        "cmc": 2.0,
+        "type_line": "Artifact",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "Blue spells you cast cost {1} less to cast.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/a/7/a77850b2-6478-449e-bdb9-5b92650e3504.jpg?1717013795"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "193071fe-180b-4d35-ba78-9c16675c29fc",
+        "name": "Sea Gate Restoration // Sea Gate, Reborn",
+        "mana_cost": "{4}{U}{U}{U}",
+        "cmc": 7.0,
+        "type_line": "Sorcery // Land",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Draw cards equal to the number of cards in your hand plus one. You have no maximum hand size for the rest of the game.\nAs this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {U}.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/1/9/193071fe-180b-4d35-ba78-9c16675c29fc.jpg?1604250788"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "5b75eb6b-d76c-4b92-b042-13493f9ef164",
+        "name": "Serum Visions",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Sorcery",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Draw a card. Scry 2.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/5/b/5b75eb6b-d76c-4b92-b042-13493f9ef164.jpg?1712354203"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "57c11175-9feb-4801-9b46-d577d5ecef40",
+        "name": "Shadow Rift",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Target creature gains shadow until end of turn. (It can block or be blocked by only creatures with shadow.)\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/5/7/57c11175-9feb-4801-9b46-d577d5ecef40.jpg?1562054228"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "ec0b99f1-d706-4332-a1c2-86d789919069",
+        "name": "Shared Discovery",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Sorcery",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "As an additional cost to cast this spell, tap four untapped creatures you control.\nDraw three cards.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/e/c/ec0b99f1-d706-4332-a1c2-86d789919069.jpg?1562709973"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "5358b87a-1a29-426d-b165-40c97da2c14d",
+        "name": "Sink into Stupor // Soporific Springs",
+        "mana_cost": "{1}{U}{U}",
+        "cmc": 3.0,
+        "type_line": "Instant // Land",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Return target spell or nonland permanent an opponent controls to its owner's hand.\nAs this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {U}.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/5/3/5358b87a-1a29-426d-b165-40c97da2c14d.jpg?1717013194"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "80dea5c0-ada3-488a-9f2b-f895b92c762f",
+        "name": "Sleight of Hand",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Sorcery",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Look at the top two cards of your library. Put one of them into your hand and the other on the bottom of your library.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/8/0/80dea5c0-ada3-488a-9f2b-f895b92c762f.jpg?1692937263"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "2dee6dca-9c7e-4347-bea7-7fecc69e5827",
+        "name": "Slip Through Space",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Sorcery",
+        "colors": [],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Devoid (This card has no color.)\nTarget creature can't be blocked this turn.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/2/d/2dee6dca-9c7e-4347-bea7-7fecc69e5827.jpg?1562904364"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "22b36ad5-bf4d-436a-9c3c-fa4acd0052fe",
+        "name": "Snapcaster Mage",
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Creature — Human Wizard",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Flash\nWhen this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost. (You may cast that card from your graveyard for its flashback cost. Then exile it.)",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/2/2/22b36ad5-bf4d-436a-9c3c-fa4acd0052fe.jpg?1736551138"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "c0bd188b-7fb9-4070-a92b-80b81ba71c61",
+        "name": "Spark Double",
+        "mana_cost": "{3}{U}",
+        "cmc": 4.0,
+        "type_line": "Creature — Illusion",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "You may have this creature enter as a copy of a creature or planeswalker you control, except it enters with an additional +1/+1 counter on it if it's a creature, it enters with an additional loyalty counter on it if it's a planeswalker, and it isn't legendary.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/c/0/c0bd188b-7fb9-4070-a92b-80b81ba71c61.jpg?1781100603"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "9fea80c4-923c-40a1-9363-bfa4c267a024",
+        "name": "Take the Fall",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Target creature gets -1/-0 until end of turn. It gets -4/-0 until end of turn instead if you control an outlaw. (Assassins, Mercenaries, Pirates, Rogues, and Warlocks are outlaws.)\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/9/f/9fea80c4-923c-40a1-9363-bfa4c267a024.jpg?1712355525"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "9341ed06-53db-4604-b60a-3ea9129afbc2",
+        "name": "The Ozolith",
+        "mana_cost": "{1}",
+        "cmc": 1.0,
+        "type_line": "Legendary Artifact",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "Whenever a creature you control leaves the battlefield, if it had counters on it, put those counters on The Ozolith.\nAt the beginning of combat on your turn, if The Ozolith has counters on it, you may move all counters from The Ozolith onto target creature.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/9/3/9341ed06-53db-4604-b60a-3ea9129afbc2.jpg?1591228544"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "4afee6b3-55a4-44e5-b08c-85e0c813cd09",
+        "name": "Thought Scour",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Target player mills two cards.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/4/a/4afee6b3-55a4-44e5-b08c-85e0c813cd09.jpg?1673147420"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "6ec6a910-f6d0-4225-8b55-d329dc788c64",
+        "name": "Thought Vessel",
+        "mana_cost": "{2}",
+        "cmc": 2.0,
+        "type_line": "Artifact",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "You have no maximum hand size.\n{T}: Add {C}.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/6/e/6ec6a910-f6d0-4225-8b55-d329dc788c64.jpg?1780930195"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",
+        "name": "Three Tree City",
+        "mana_cost": "",
+        "cmc": 0.0,
+        "type_line": "Legendary Land",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "As Three Tree City enters, choose a creature type.\n{T}: Add {C}.\n{2}, {T}: Choose a color. Add an amount of mana of that color equal to the number of creatures you control of the chosen type.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/5/6/56f88a48-cced-4a9d-8c19-e4f105f0d8a2.jpg?1721427358"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "60c38f83-32af-4819-b259-a986860f484a",
+        "name": "Twisted Image",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Switch target creature's power and toughness until end of turn.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/6/0/60c38f83-32af-4819-b259-a986860f484a.jpg?1562436093"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "fc48180a-ccac-469f-938d-c050821d0160",
+        "name": "Unending Whisper",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Sorcery",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Draw a card.\nHarmonize {5}{U} (You may cast this card from your graveyard for its harmonize cost. You may tap a creature you control to reduce that cost by {X}, where X is its power. Then exile this spell.)",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/f/c/fc48180a-ccac-469f-938d-c050821d0160.jpg?1743204207"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "f0b97772-9490-4db3-b4dd-a87d973680a5",
+        "name": "Visions of Beyond",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Draw a card. If a graveyard has twenty or more cards in it, draw three cards instead.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/f/0/f0b97772-9490-4db3-b4dd-a87d973680a5.jpg?1547516684"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "739aaaac-c424-4ea7-a084-62a6fc0438b0",
+        "name": "Island",
+        "mana_cost": "",
+        "cmc": 0.0,
+        "type_line": "Basic Land — Island",
+        "colors": [],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "({T}: Add {U}.)",
+        "is_basic_land": true,
+        "image_url": "https://cards.scryfall.io/normal/front/7/3/739aaaac-c424-4ea7-a084-62a6fc0438b0.jpg?1777658399"
+      },
+      "quantity": 22
+    },
+    {
+      "card": {
+        "scryfall_id": "4f28e706-c488-4525-ad8a-977a5fa77f80",
+        "name": "Consider",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/4/f/4f28e706-c488-4525-ad8a-977a5fa77f80.jpg?1773975234"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "bf5e0a50-304c-4b3f-b5f7-1ca1213c0282",
+        "name": "Danny Pink",
+        "mana_cost": "{3}{U}",
+        "cmc": 4.0,
+        "type_line": "Legendary Creature — Human Soldier Advisor",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Mentor (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)\nCreatures you control have \"Whenever one or more counters are put on this creature for the first time each turn, draw a card.\"",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/b/f/bf5e0a50-304c-4b3f-b5f7-1ca1213c0282.jpg?1696636558"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "babd2248-5517-4b7b-a159-9a1f7b5583c8",
+        "name": "High Tide",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Until end of turn, whenever a player taps an Island for mana, that player adds an additional {U}.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/b/a/babd2248-5517-4b7b-a159-9a1f7b5583c8.jpg?1762772978"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "0841423d-7a27-4bc5-9ac2-0ba47648c6f1",
+        "name": "Leap",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Target creature gains flying until end of turn.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/0/8/0841423d-7a27-4bc5-9ac2-0ba47648c6f1.jpg?1562595906"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "f85ab5f9-508e-45de-8fa1-ce1f16552ffc",
+        "name": "Lotus Petal",
+        "mana_cost": "{0}",
+        "cmc": 0.0,
+        "type_line": "Artifact",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "{T}, Sacrifice this artifact: Add one mana of any color.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/f/8/f85ab5f9-508e-45de-8fa1-ce1f16552ffc.jpg?1701537448"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "bbc99a51-1501-4525-a3cc-f48249b64bed",
+        "name": "Opt",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Scry 1. (Look at the top card of your library. You may put that card on the bottom.)\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/b/b/bbc99a51-1501-4525-a3cc-f48249b64bed.jpg?1743206354"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "869a6c06-eae5-418e-9a5c-26598a929416",
+        "name": "Peek",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Look at target player's hand.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/8/6/869a6c06-eae5-418e-9a5c-26598a929416.jpg?1758104080"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "dc69f960-68ba-4315-8146-6a7a82047503",
+        "name": "Ponder",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Sorcery",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Look at the top three cards of your library, then put them back in any order. You may shuffle.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/d/c/dc69f960-68ba-4315-8146-6a7a82047503.jpg?1743206358"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "4131fa63-5afc-4b63-a4b4-f47b4bced87f",
+        "name": "Pongify",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Destroy target creature. It can't be regenerated. Its controller creates a 3/3 green Ape creature token.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/4/1/4131fa63-5afc-4b63-a4b4-f47b4bced87f.jpg?1743206367"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "dd29a0e5-c1de-4e8a-8866-715e9f9cde1f",
+        "name": "Preordain",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Sorcery",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Scry 2, then draw a card. (To scry 2, look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/d/d/dd29a0e5-c1de-4e8a-8866-715e9f9cde1f.jpg?1764118090"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "67751745-61c9-488f-b5b3-310c0bafdda7",
+        "name": "Quicken",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "The next sorcery spell you cast this turn can be cast as though it had flash. (It can be cast any time you could cast an instant.)\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/6/7/67751745-61c9-488f-b5b3-310c0bafdda7.jpg?1706983318"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "265b80cd-2e9c-4e4b-a065-eafb29b3e07a",
+        "name": "Repeal",
+        "mana_cost": "{X}{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Return target nonland permanent with mana value X to its owner's hand.\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/2/6/265b80cd-2e9c-4e4b-a065-eafb29b3e07a.jpg?1706239826"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "5443f46d-03f9-468e-a78d-a059529b1151",
+        "name": "Resculpt",
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Exile target artifact or creature. Its controller creates a 4/4 blue and red Elemental creature token.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/5/4/5443f46d-03f9-468e-a78d-a059529b1151.jpg?1775940996"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "f13406c6-f208-402a-94d3-a94a24f03563",
+        "name": "Snap",
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Return target creature to its owner's hand. Untap up to two lands.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/f/1/f13406c6-f208-402a-94d3-a94a24f03563.jpg?1675199430"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "91fdb56b-54d5-4272-8319-505ff987fe9b",
+        "name": "Sol Ring",
+        "mana_cost": "{1}",
+        "cmc": 1.0,
+        "type_line": "Artifact",
+        "colors": [],
+        "color_identity": [],
+        "oracle_text": "{T}: Add {C}{C}.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/9/1/91fdb56b-54d5-4272-8319-505ff987fe9b.jpg?1780930072"
+      },
+      "quantity": 1
+    },
+    {
+      "card": {
+        "scryfall_id": "35f68eb3-9b40-4967-a52e-f95aec6e3fbf",
+        "name": "Startle",
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Instant",
+        "colors": [
+          "U"
+        ],
+        "color_identity": [
+          "U"
+        ],
+        "oracle_text": "Target creature gets -2/-0 until end of turn. Create a 2/2 black Zombie creature token with decayed. (It can't block. When it attacks, sacrifice it at end of combat.)\nDraw a card.",
+        "is_basic_land": false,
+        "image_url": "https://cards.scryfall.io/normal/front/3/5/35f68eb3-9b40-4967-a52e-f95aec6e3fbf.jpg?1634349347"
+      },
+      "quantity": 1
+    }
+  ]
+}
